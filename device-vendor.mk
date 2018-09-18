@@ -13,5 +13,6 @@
 # limitations under the License.
 #
 
-PRODUCT_PACKAGES += \
-	Browser2
+PRODUCT_PACKAGES := \
+	Browser2 \
+	FairphoneSetupWizard

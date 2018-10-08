@@ -14,5 +14,4 @@
 #
 
 PRODUCT_PACKAGES := \
-	Browser2 \
 	FairphoneSetupWizard
